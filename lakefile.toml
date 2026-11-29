@@ -4,3 +4,14 @@ defaultTargets = ["JenLea"]
 
 [[lean_lib]]
 name = "JenLea"
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# Examples
+
+[[lean_exe]]
+name = "hello-world"
+srcDir = "examples"
+root = "HelloWorld"
